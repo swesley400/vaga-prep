@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-src blob:; object-src blob:; font-src 'self' data:; connect-src 'self' data: blob:">
+  <title>Vaga Prep</title>
+  <link rel="stylesheet" href="vendor/forma-pdf/forma-pdf.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Vaga Prep<span>protótipo local</span></div>
+    <nav>
+      <button data-view="job" class="nav-item">Nova vaga</button>
+      <button data-view="profile" class="nav-item">Meu perfil</button>
+      <button data-view="settings" class="nav-item">Configurações</button>
+    </nav>
+    <div class="history">
+      <h3>Vagas analisadas</h3>
+      <ul id="history"></ul>
+    </div>
+  </aside>
+  <main id="main"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

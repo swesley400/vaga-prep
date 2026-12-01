@@ -1,0 +1,687 @@
+{
+  "id": "faixa",
+  "name": "Faixa superior",
+  "description": "Cabeçalho em faixa de cor com foto, nome em branco e títulos de seção com marcador. Corpo em uma coluna, amigável a ATS.",
+  "fit": "flow",
+  "origin": "builtin",
+  "blocks": {
+    "faixa": "#1e3a5f",
+    "summary-bar": "#2f80c8",
+    "experience-bar": "#2f80c8",
+    "skills-bar": "#2f80c8",
+    "education-bar": "#2f80c8",
+    "languages-bar": "#2f80c8",
+    "extras-bar": "#2f80c8"
+  },
+  "art": {},
+  "photoStyle": null,
+  "photo": {
+    "fields": [
+      "photo"
+    ],
+    "collapse": false,
+    "patch": {
+      "name": {
+        "x": 18,
+        "width": 174
+      },
+      "headline": {
+        "x": 18,
+        "width": 174
+      },
+      "contact": {
+        "x": 18,
+        "width": 174
+      }
+    }
+  },
+  "units": [
+    {
+      "when": "summary",
+      "fields": [
+        "summary-title",
+        "summary",
+        "summary-bar"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "skills",
+      "fields": [
+        "skills-title",
+        "skills",
+        "skills-bar"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "education",
+      "fields": [
+        "education-title",
+        "education",
+        "education-bar"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "languages",
+      "fields": [
+        "languages-title",
+        "languages",
+        "languages-bar"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "extras",
+      "fields": [
+        "extras-title",
+        "extras",
+        "extras-bar"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "exp1.title",
+      "fields": [
+        "exp1-title",
+        "exp1-period",
+        "exp1-details"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "exp2.title",
+      "fields": [
+        "exp2-title",
+        "exp2-period",
+        "exp2-details"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "exp3.title",
+      "fields": [
+        "exp3-title",
+        "exp3-period",
+        "exp3-details"
+      ],
+      "collapse": true
+    },
+    {
+      "when": "exp4.title",
+      "fields": [
+        "exp4-title",
+        "exp4-period",
+        "exp4-details"
+      ],
+      "collapse": true
+    }
+  ],
+  "layout": {
+    "schemaVersion": 1,
+    "name": "Faixa superior",
+    "page": {
+      "size": "A4",
+      "orientation": "portrait",
+      "automaticPageBreaks": true
+    },
+    "pages": [
+      {
+        "id": "page-1",
+        "background": "#ffffff",
+        "fields": [
+          {
+            "id": "faixa",
+            "label": "Faixa do cabeçalho",
+            "x": 0,
+            "y": 0,
+            "width": 210,
+            "type": "image",
+            "height": 50,
+            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAC+CAIAAABClvyRAAADeElEQVR4nO3WUQkAIBTAwJfEIJaxfwtLDAQ5uAD73Kx9AAAIzfMCAIDPGCwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIGSwAgJjBAgCIXSGUiRlVlc42AAAAAElFTkSuQmCC"
+          },
+          {
+            "id": "summary-bar",
+            "label": "Marcador: resumo",
+            "x": 18,
+            "y": 60.6,
+            "width": 2.4,
+            "type": "image",
+            "height": 4.8,
+            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAATCAIAAAAmiQu5AAAAFUlEQVR4nGPQbziBBzGMSo9KEy0NANDFFmIOxh7wAAAAAElFTkSuQmCC"
+          },
+          {
+            "id": "experience-bar",
+            "label": "Marcador: experiência",
+            "x": 18,
+            "y": 79.6,
+            "width": 2.4,
+            "type": "image",
+            "height": 4.8,
+            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAATCAIAAAAmiQu5AAAAFUlEQVR4nGPQbziBBzGMSo9KEy0NANDFFmIOxh7wAAAAAElFTkSuQmCC"
+          },
+          {
+            "id": "skills-bar",
+            "label": "Marcador: competências",
+            "x": 18,
+            "y": 147.6,
+            "width": 2.4,
+            "type": "image",
+            "height": 4.8,
+            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAATCAIAAAAmiQu5AAAAFUlEQVR4nGPQbziBBzGMSo9KEy0NANDFFmIOxh7wAAAAAElFTkSuQmCC"
+          },
+          {
+            "id": "education-bar",
+            "label": "Marcador: formação",
+            "x": 18,
+            "y": 163.6,
+            "width": 2.4,
+            "type": "image",
+            "height": 4.8,
+            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAATCAIAAAAmiQu5AAAAFUlEQVR4nGPQbziBBzGMSo9KEy0NANDFFmIOxh7wAAAAAElFTkSuQmCC"
+          },
+          {
+            "id": "languages-bar",
+            "label": "Marcador: idiomas",
+            "x": 18,
+            "y": 179.6,
+            "width": 2.4,
+            "type": "image",
+            "height": 4.8,
+            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAATCAIAAAAmiQu5AAAAFUlEQVR4nGPQbziBBzGMSo9KEy0NANDFFmIOxh7wAAAAAElFTkSuQmCC"
+          },
+          {
+            "id": "extras-bar",
+            "label": "Marcador: certificações e projetos",
+            "x": 18,
+            "y": 195.6,
+            "width": 2.4,
+            "type": "image",
+            "height": 4.8,
+            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAATCAIAAAAmiQu5AAAAFUlEQVR4nGPQbziBBzGMSo9KEy0NANDFFmIOxh7wAAAAAElFTkSuQmCC"
+          },
+          {
+            "id": "photo",
+            "label": "Foto",
+            "x": 18,
+            "y": 11,
+            "width": 28,
+            "type": "image",
+            "height": 28,
+            "binding": "photo",
+            "source": ""
+          },
+          {
+            "id": "name",
+            "label": "Nome",
+            "x": 54,
+            "y": 12,
+            "width": 138,
+            "type": "text",
+            "height": 10,
+            "binding": "person.name",
+            "text": "",
+            "style": {
+              "fontSize": 22,
+              "color": "#ffffff",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "headline",
+            "label": "Título profissional",
+            "x": 54,
+            "y": 24,
+            "width": 138,
+            "type": "text",
+            "height": 6,
+            "binding": "person.headline",
+            "text": "",
+            "style": {
+              "fontSize": 11.5,
+              "color": "#bcd4ee",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "contact",
+            "label": "Contato",
+            "x": 54,
+            "y": 32,
+            "width": 138,
+            "type": "text",
+            "height": 5,
+            "binding": "person.contact",
+            "text": "",
+            "style": {
+              "fontSize": 8.5,
+              "color": "#e6eef7",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "summary-title",
+            "label": "Título: resumo",
+            "x": 23,
+            "y": 60,
+            "width": 169,
+            "type": "text",
+            "height": 6,
+            "binding": "labels.summary",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e3a5f",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "summary",
+            "label": "Resumo",
+            "x": 18,
+            "y": 67,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "summary",
+            "text": "",
+            "style": {
+              "fontSize": 9.6,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "experience-title",
+            "label": "Título: experiência",
+            "x": 23,
+            "y": 79,
+            "width": 169,
+            "type": "text",
+            "height": 6,
+            "binding": "labels.experience",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e3a5f",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp1-title",
+            "label": "Experiência 1: cargo e empresa",
+            "x": 18,
+            "y": 86,
+            "width": 130,
+            "type": "text",
+            "height": 5,
+            "binding": "exp1.title",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e2a38",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp1-period",
+            "label": "Experiência 1: período",
+            "x": 148,
+            "y": 86,
+            "width": 44,
+            "type": "text",
+            "height": 5,
+            "binding": "exp1.period",
+            "text": "",
+            "style": {
+              "fontSize": 8.8,
+              "color": "#2f80c8",
+              "bold": false,
+              "align": "right"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp1-details",
+            "label": "Experiência 1: realizações",
+            "x": 18,
+            "y": 91.8,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "exp1.details",
+            "text": "",
+            "style": {
+              "fontSize": 9.2,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp2-title",
+            "label": "Experiência 2: cargo e empresa",
+            "x": 18,
+            "y": 101,
+            "width": 130,
+            "type": "text",
+            "height": 5,
+            "binding": "exp2.title",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e2a38",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp2-period",
+            "label": "Experiência 2: período",
+            "x": 148,
+            "y": 101,
+            "width": 44,
+            "type": "text",
+            "height": 5,
+            "binding": "exp2.period",
+            "text": "",
+            "style": {
+              "fontSize": 8.8,
+              "color": "#2f80c8",
+              "bold": false,
+              "align": "right"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp2-details",
+            "label": "Experiência 2: realizações",
+            "x": 18,
+            "y": 106.8,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "exp2.details",
+            "text": "",
+            "style": {
+              "fontSize": 9.2,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp3-title",
+            "label": "Experiência 3: cargo e empresa",
+            "x": 18,
+            "y": 116,
+            "width": 130,
+            "type": "text",
+            "height": 5,
+            "binding": "exp3.title",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e2a38",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp3-period",
+            "label": "Experiência 3: período",
+            "x": 148,
+            "y": 116,
+            "width": 44,
+            "type": "text",
+            "height": 5,
+            "binding": "exp3.period",
+            "text": "",
+            "style": {
+              "fontSize": 8.8,
+              "color": "#2f80c8",
+              "bold": false,
+              "align": "right"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp3-details",
+            "label": "Experiência 3: realizações",
+            "x": 18,
+            "y": 121.8,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "exp3.details",
+            "text": "",
+            "style": {
+              "fontSize": 9.2,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp4-title",
+            "label": "Experiência 4: cargo e empresa",
+            "x": 18,
+            "y": 131,
+            "width": 130,
+            "type": "text",
+            "height": 5,
+            "binding": "exp4.title",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e2a38",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp4-period",
+            "label": "Experiência 4: período",
+            "x": 148,
+            "y": 131,
+            "width": 44,
+            "type": "text",
+            "height": 5,
+            "binding": "exp4.period",
+            "text": "",
+            "style": {
+              "fontSize": 8.8,
+              "color": "#2f80c8",
+              "bold": false,
+              "align": "right"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "exp4-details",
+            "label": "Experiência 4: realizações",
+            "x": 18,
+            "y": 136.8,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "exp4.details",
+            "text": "",
+            "style": {
+              "fontSize": 9.2,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "skills-title",
+            "label": "Título: competências",
+            "x": 23,
+            "y": 147,
+            "width": 169,
+            "type": "text",
+            "height": 6,
+            "binding": "labels.skills",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e3a5f",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "skills",
+            "label": "Competências",
+            "x": 18,
+            "y": 154,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "skills",
+            "text": "",
+            "style": {
+              "fontSize": 9.4,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "education-title",
+            "label": "Título: formação",
+            "x": 23,
+            "y": 163,
+            "width": 169,
+            "type": "text",
+            "height": 6,
+            "binding": "labels.education",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e3a5f",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "education",
+            "label": "Formação",
+            "x": 18,
+            "y": 170,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "education",
+            "text": "",
+            "style": {
+              "fontSize": 9.4,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "languages-title",
+            "label": "Título: idiomas",
+            "x": 23,
+            "y": 179,
+            "width": 169,
+            "type": "text",
+            "height": 6,
+            "binding": "labels.languages",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e3a5f",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "languages",
+            "label": "Idiomas",
+            "x": 18,
+            "y": 186,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "languages",
+            "text": "",
+            "style": {
+              "fontSize": 9.4,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "extras-title",
+            "label": "Título: certificações e projetos",
+            "x": 23,
+            "y": 195,
+            "width": 169,
+            "type": "text",
+            "height": 6,
+            "binding": "labels.extras",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#1e3a5f",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "extras",
+            "label": "Certificações e projetos",
+            "x": 18,
+            "y": 202,
+            "width": 174,
+            "type": "text",
+            "height": 4,
+            "binding": "extras",
+            "text": "",
+            "style": {
+              "fontSize": 9.4,
+              "color": "#2b3440",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          }
+        ]
+      }
+    ]
+  }
+}

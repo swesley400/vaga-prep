@@ -1,0 +1,7 @@
+node_modules/
+src/renderer/vendor/
+out/
+release/
+*.log
+.DS_Store
+sdk/

@@ -1,0 +1,224 @@
+{
+  "id": "executivo",
+  "name": "Executivo",
+  "description": "Combina com o currículo Executivo: cabeçalho centralizado e filete duplo dourado.",
+  "layout": {
+    "schemaVersion": 1,
+    "name": "Carta de apresentação",
+    "page": {
+      "size": "A4",
+      "orientation": "portrait",
+      "automaticPageBreaks": true
+    },
+    "pages": [
+      {
+        "id": "page-1",
+        "background": "#fdfcf9",
+        "fields": [
+          {
+            "id": "name",
+            "type": "text",
+            "label": "Nome",
+            "x": 18,
+            "y": 18,
+            "width": 174,
+            "height": 11,
+            "binding": "person.name",
+            "text": "",
+            "style": {
+              "fontSize": 24,
+              "color": "#1f1f1f",
+              "bold": true,
+              "align": "center"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "headline",
+            "type": "text",
+            "label": "Título profissional",
+            "x": 18,
+            "y": 31,
+            "width": 174,
+            "height": 6,
+            "binding": "person.headline",
+            "text": "",
+            "style": {
+              "fontSize": 11.5,
+              "color": "#8a6a2f",
+              "bold": false,
+              "align": "center"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "contact",
+            "type": "text",
+            "label": "Contato",
+            "x": 18,
+            "y": 38.5,
+            "width": 174,
+            "height": 5,
+            "binding": "person.contact",
+            "text": "",
+            "style": {
+              "fontSize": 8.6,
+              "color": "#555555",
+              "bold": false,
+              "align": "center"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "rule-top",
+            "type": "line",
+            "label": "Filete grosso",
+            "x": 18,
+            "y": 47,
+            "width": 174,
+            "height": 1,
+            "color": "#8a6a2f",
+            "thickness": 0.9
+          },
+          {
+            "id": "rule-bottom",
+            "type": "line",
+            "label": "Filete fino",
+            "x": 18,
+            "y": 48.6,
+            "width": 174,
+            "height": 1,
+            "color": "#8a6a2f",
+            "thickness": 0.3
+          },
+          {
+            "id": "date",
+            "type": "text",
+            "label": "Data",
+            "x": 18,
+            "y": 58,
+            "width": 174,
+            "height": 5,
+            "binding": "letter.date",
+            "text": "",
+            "style": {
+              "fontSize": 9.5,
+              "color": "#5b6675",
+              "bold": false,
+              "align": "right"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "recipient",
+            "type": "text",
+            "label": "Destinatário",
+            "x": 18,
+            "y": 67,
+            "width": 174,
+            "height": 5,
+            "binding": "letter.recipient",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#8a6a2f",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "greeting",
+            "type": "text",
+            "label": "Saudação",
+            "x": 18,
+            "y": 79,
+            "width": 174,
+            "height": 5,
+            "binding": "letter.greeting",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#2a2a2a",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "body",
+            "type": "text",
+            "label": "Corpo da carta",
+            "x": 18,
+            "y": 88,
+            "width": 174,
+            "height": 5,
+            "binding": "letter.body",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#2a2a2a",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "closing",
+            "type": "text",
+            "label": "Despedida",
+            "x": 18,
+            "y": 99,
+            "width": 174,
+            "height": 5,
+            "binding": "letter.closing",
+            "text": "",
+            "style": {
+              "fontSize": 10.5,
+              "color": "#2a2a2a",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "signature",
+            "type": "text",
+            "label": "Assinatura",
+            "x": 18,
+            "y": 106,
+            "width": 174,
+            "height": 6,
+            "binding": "letter.signature",
+            "text": "",
+            "style": {
+              "fontSize": 11,
+              "color": "#2a2a2a",
+              "bold": true,
+              "align": "left"
+            },
+            "overflow": "auto"
+          },
+          {
+            "id": "signature-contact",
+            "type": "text",
+            "label": "Contato da assinatura",
+            "x": 18,
+            "y": 113,
+            "width": 174,
+            "height": 5,
+            "binding": "person.contact",
+            "text": "",
+            "style": {
+              "fontSize": 8.5,
+              "color": "#5b6675",
+              "bold": false,
+              "align": "left"
+            },
+            "overflow": "auto"
+          }
+        ]
+      }
+    ]
+  }
+}

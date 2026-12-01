@@ -1,0 +1,60 @@
+{
+  "name": "vaga-prep",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Protótipo local: perfil, aderência à vaga, currículo ajustado e preparação para entrevista.",
+  "type": "module",
+  "main": "src/main/main.js",
+  "scripts": {
+    "sync-sdk": "node scripts/sync-sdk.mjs",
+    "postinstall": "node scripts/sync-sdk.mjs",
+    "start": "electron .",
+    "test": "node --test test/*.test.mjs",
+    "smoke": "electron scripts/smoke.mjs",
+    "layouts": "node scripts/make-layouts.mjs && node scripts/make-letters.mjs",
+    "assets": "electron scripts/render-assets.mjs",
+    "samples": "electron scripts/render-samples.mjs",
+    "dist": "node scripts/sync-sdk.mjs --strict && electron-builder --win nsis portable"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "openai": "^7.65.0",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "author": "Pedro",
+  "build": {
+    "appId": "local.vagaprep.app",
+    "productName": "Vaga Prep",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "package.json",
+      "src/**/*",
+      "!src/**/*.map"
+    ],
+    "asarUnpack": [
+      "node_modules/pdfjs-dist/standard_fonts/**"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "artifactName": "Vaga-Prep-${version}-${arch}-${os}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Vaga-Prep-Setup-${version}.${ext}",
+      "shortcutName": "Vaga Prep"
+    },
+    "portable": {
+      "artifactName": "Vaga-Prep-Portatil-${version}.${ext}"
+    }
+  }
+}
